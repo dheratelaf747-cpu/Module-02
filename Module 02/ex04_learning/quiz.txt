@@ -1,0 +1,24 @@
+QUESTION 1
+- Question: A pizza is divided into 8 equal slices. You eat 3 slices. What fraction of the pizza did you eat?
+- AI's answer: 3/8
+- Check: ✅ correct → The numerator is 3 because 3 slices were eaten, and the denominator is 8 because the pizza has 8 equal slices.
+
+QUESTION 2
+- Question: What is the numerator in the fraction 5/7?
+- AI's answer: 7
+- Check: ❌ wrong → The correct answer is 5. The numerator is the top number in a fraction.
+
+QUESTION 3
+- Question: Which fraction is bigger, 2/3 or 3/5?
+- AI's answer: 2/3
+- Check: ✅ correct → 2/3 = 10/15 and 3/5 = 9/15. Since 10 is greater than 9, 2/3 is bigger.
+
+QUESTION 4
+- Question: You have 12 marbles and give 1/4 of them to your friend. How many marbles do you give?
+- AI's answer: 3 marbles
+- Check: ✅ correct → 12 ÷ 4 = 3, so you give your friend 3 marbles.
+
+QUESTION 5
+- Question: What is the result of 1/2 + 1/4?
+- AI's answer: 2/6
+- Check: ❌ wrong → The correct answer is 3/4. First, change 1/2 into 2/4. Then add 2/4 + 1/4 = 3/4.
